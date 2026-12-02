@@ -1,0 +1,9 @@
+{
+  "name": "MuchBetterTamesBarrierFix",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Companion patch for MuchBetterTames: stops the stuck hard-reset from removing status effects (e.g. Staff of Protection shields) from tames.",
+  "dependencies": [
+    "BiberiTeam-MuchBetterTames-2.0.0"
+  ]
+}
